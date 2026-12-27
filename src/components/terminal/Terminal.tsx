@@ -132,7 +132,7 @@ function createBootLines(): OutputLine[] {
       "workflows           view AI workflows",
       "research            browse research",
       "demo yijing         launch a live project",
-      "search automation    search the workbench",
+      "search agent        search the workbench",
       "help                 command reference",
     ] },
     { type: "text", text: "" },
