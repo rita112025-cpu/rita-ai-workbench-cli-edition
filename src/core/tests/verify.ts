@@ -306,7 +306,7 @@ console.log("\n[13b] demo action.url strictly matches the manifest for every pro
       mismatches++;
     }
   }
-  assert(mismatches === 0, "37 demo action.url === manifest links.demo for all 43 projects", `${mismatches} mismatch(es)`);
+  assert(mismatches === 0, "37 demo action.url === manifest links.demo for all projects", `${mismatches} mismatch(es)`);
 }
 
 console.log("\n[14] VFS writable-tree lookups do not fall through Object.prototype");

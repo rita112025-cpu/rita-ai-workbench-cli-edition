@@ -4,7 +4,7 @@
  * Source:  https://github.com/rita112025-cpu/rita-ai-workbench
  * Method:  `git clone --depth 1` then read of:
  *            - README.md
- *            - app.js   (the `tools` array — 43 entries)
+ *            - app.js   (the `tools` array)
  *
  * Provenance (_meta):
  *   source              file inside the repo the value came from
@@ -136,7 +136,7 @@ export const ABOUT: AboutInfo = deepFreeze({
     "學習與資源",
     "生活 / 其他",
   ],
-  totalTools: 43,
+  totalTools: 40,
   links: {
     github: "https://github.com/rita112025-cpu/rita-ai-workbench",
     demo: null,
@@ -145,7 +145,7 @@ export const ABOUT: AboutInfo = deepFreeze({
 });
 
 /* ------------------------------------------------------------------ */
-/* Projects (43 — verbatim from repo app.js `tools` array)            */
+/* Projects (40 — from repo app.js `tools`; non-public repos removed) */
 /* ------------------------------------------------------------------ */
 
 export const PROJECTS: Project[] = deepFreeze([
@@ -164,7 +164,7 @@ export const PROJECTS: Project[] = deepFreeze([
   { id: "claude-dual-session-prompts", name: "claude-dual-session-prompts", repo: "claude-dual-session-prompts", owner: "rita112025-cpu", category: "Claude Code 分工", description: "Claude Code 多視窗分工 Prompt。", detail: "支援不同 Claude Code 視窗分別負責讀程式、改程式、驗收、整合報告。", tags: ["Claude Code", "分工", "Prompt"], status: "常用", links: { github: "https://github.com/rita112025-cpu/claude-dual-session-prompts", demo: "https://rita112025-cpu.github.io/claude-dual-session-prompts/" }, _meta: META_TOOL },
   { id: "claude-skill-deck", name: "claude-skill-deck", repo: "claude-skill-deck", owner: "rita112025-cpu", category: "Claude Code 分工", description: "Claude Skill 教材與簡報。", detail: "適合整理 Claude Skills 的概念、應用方式與展示內容。", tags: ["Claude", "Skill", "Deck"], status: "可用", links: { github: "https://github.com/rita112025-cpu/claude-skill-deck", demo: "https://rita112025-cpu.github.io/claude-skill-deck/" }, _meta: META_TOOL },
   { id: "claude-guide-presbyopia-friendly", name: "claude-guide-presbyopia-friendly", repo: "Claude-Guide-Presbyopia-Friendly", owner: "rita112025-cpu", category: "Claude Code 分工", description: "Claude 使用指南。", detail: "整理 Claude 使用方式、分工模式與實務操作說明，適合長時間閱讀。", tags: ["Claude", "Guide", "Workflow"], status: "可用", links: { github: "https://github.com/rita112025-cpu/Claude-Guide-Presbyopia-Friendly", demo: "https://rita112025-cpu.github.io/Claude-Guide-Presbyopia-Friendly/" }, _meta: META_TOOL },
-  { id: "six-skills-dashboard", name: "Six-Skills-Dashboard", repo: "Six-Skills-Dashboard", owner: "rita112025-cpu", category: "Claude Code 分工", description: "Agent Skill 總覽儀表板。", detail: "16 個 skill（6 核心 + 10 堆疊）集中管理，含階段篩選、互動評分、一鍵複製安裝路徑與 7 步工作流程圖。單檔 HTML、零依賴。", tags: ["Skill", "Dashboard", "Agent"], status: "常用", links: { github: "https://github.com/rita112025-cpu/Six-Skills-Dashboard", demo: "https://rita112025-cpu.github.io/Six-Skills-Dashboard/" }, _meta: META_TOOL },
+  { id: "six-skills-dashboard", name: "agent-skills-dashboard", repo: "agent-skills-dashboard", owner: "rita112025-cpu", category: "Claude Code 分工", description: "Agent Skill 總覽儀表板。", detail: "16 個 skill（6 核心 + 10 堆疊）集中管理，含階段篩選、互動評分、一鍵複製安裝路徑與 7 步工作流程圖。單檔 HTML、零依賴。", tags: ["Skill", "Dashboard", "Agent"], status: "常用", links: { github: "https://github.com/rita112025-cpu/agent-skills-dashboard", demo: "https://rita112025-cpu.github.io/agent-skills-dashboard/" }, _meta: META_TOOL },
   { id: "i-have-adhd", name: "i-have-adhd", repo: "i-have-adhd", owner: "rita112025-cpu", category: "Claude Code 分工", description: "ADHD 友善輸出 Skill。", detail: "fork 自上游，讓 coding agent 不要把答案埋在長篇說明裡：先給下一步動作、步驟編號、結尾一個具體行動。", tags: ["Skill", "輸出", "ADHD"], status: "常用", links: { github: "https://github.com/rita112025-cpu/i-have-adhd", demo: null }, _meta: META_TOOL },
   { id: "fable5-agent-battle", name: "fable5-agent-battle", repo: "fable5-agent-battle", owner: "rita112025-cpu", category: "Claude Code 分工", description: "AI Agent 對比驗收工作流。", detail: "獨立提案、隔離實作、共同驗收與證據裁決，用來比較多個 agent 的解法並留下可稽核的決策紀錄。", tags: ["Agent", "驗收", "工作流"], status: "研究中", links: { github: "https://github.com/rita112025-cpu/fable5-agent-battle", demo: null }, _meta: META_TOOL },
 
@@ -178,7 +178,6 @@ export const PROJECTS: Project[] = deepFreeze([
   { id: "gods-eye-view", name: "gods-eye-view", repo: "gods-eye-view", owner: "rita112025-cpu", category: "AI 實驗 / Demo", description: "3D 地球開源情報視覺化。", detail: "fork 自上游，在瀏覽器裡用真實公開資料呈現衛星模擬視角，適合當地理資料視覺化的參考。", tags: ["3D", "OSINT", "視覺化"], status: "研究中", links: { github: "https://github.com/rita112025-cpu/gods-eye-view", demo: null }, fork: true, _meta: META_TOOL },
 
   { id: "construction-quote-tools", name: "taiwan-construction-quote-tools", repo: "construction-quote-tools", owner: "rita112025-cpu", category: "工程 / 報價工具", description: "台灣工程報價工具。", detail: "用於工程報價、材料項目、估價資料整理與比對。", tags: ["工程", "報價", "台灣"], status: "常用", links: { github: "https://github.com/rita112025-cpu/construction-quote-tools", demo: null }, _meta: META_TOOL },
-  { id: "tw-construction-quote-parser", name: "tw-construction-quote-parser", repo: "tw-construction-quote-parser", owner: "rita112025-cpu", category: "工程 / 報價工具", description: "工程報價解析器。", detail: "解析工程報價資料，適合搭配 BOQ、標單或廠商報價整理。", tags: ["工程", "Parser", "BOQ"], status: "可用", links: { github: "https://github.com/rita112025-cpu/tw-construction-quote-parser", demo: null }, _meta: META_TOOL },
   { id: "boq-quote-cleaner", name: "boq-quote-cleaner", repo: "boq-quote-cleaner", owner: "rita112025-cpu", category: "工程 / 報價工具", description: "BOQ 報價清理工具。", detail: "清理 BOQ、報價表、材料項目與格式混亂的工程資料。", tags: ["BOQ", "報價", "清理"], status: "常用", links: { github: "https://github.com/rita112025-cpu/boq-quote-cleaner", demo: null }, _meta: META_TOOL },
   { id: "mep-boq-toolkit", name: "mep-boq-toolkit", repo: "mep-boq-toolkit", owner: "rita112025-cpu", category: "工程 / 報價工具", description: "機電標單工具組。", detail: "機電標單清整、預算覆核、系統別造價分析與 SAP 對帳的 Python 工具，含 Tkinter GUI。", tags: ["機電", "標單", "Python"], status: "可用", links: { github: "https://github.com/rita112025-cpu/mep-boq-toolkit", demo: null }, _meta: META_TOOL },
 
@@ -195,9 +194,7 @@ export const PROJECTS: Project[] = deepFreeze([
   { id: "ssdc-glossary-v5", name: "Ssdc-Glossary-V5-Final-Unfrozen_-", repo: "Ssdc-Glossary-V5-Final-Unfrozen_-", owner: "rita112025-cpu", category: "學習與資源", description: "技術名詞對照表。", detail: "通用軟體工程術語表，附大字版互動頁，適合查詢與內部溝通對齊用語。", tags: ["術語", "對照表", "軟體工程"], status: "可用", links: { github: "https://github.com/rita112025-cpu/Ssdc-Glossary-V5-Final-Unfrozen_-", demo: "https://rita112025-cpu.github.io/Ssdc-Glossary-V5-Final-Unfrozen_-/" }, _meta: META_TOOL },
 
   { id: "tainan-trip", name: "tainan-trip", repo: "tainan-trip", owner: "rita112025-cpu", category: "生活 / 其他", description: "台南行程 PWA・藍晒圖版。", detail: "工程藍圖紙風格大字版，支援離線、地圖導航、加入主畫面，行程住宿交通一鍵查看。", tags: ["PWA", "旅遊", "離線"], status: "可用", links: { github: "https://github.com/rita112025-cpu/tainan-trip", demo: "https://rita112025-cpu.github.io/tainan-trip/" }, _meta: META_TOOL },
-  { id: "tainan-trip-meta", name: "tainan-trip_meta", repo: "tainan-trip_meta", owner: "rita112025-cpu", category: "生活 / 其他", description: "台南行程 PWA・溫暖版。", detail: "同一份台南行程的大字溫暖版配色，支援離線、地圖導航與加入主畫面。", tags: ["PWA", "旅遊", "大字版"], status: "可用", links: { github: "https://github.com/rita112025-cpu/tainan-trip_meta", demo: "https://rita112025-cpu.github.io/tainan-trip_meta/" }, _meta: META_TOOL },
   { id: "japan-travel", name: "japan_travel", repo: "japan_travel", owner: "rita112025-cpu", category: "生活 / 其他", description: "沖繩自駕行程 PWA。", detail: "沖繩南國自駕慢遊行程表，離線可用、可加入手機主畫面。", tags: ["PWA", "沖繩", "自駕"], status: "可用", links: { github: "https://github.com/rita112025-cpu/japan_travel", demo: "https://rita112025-cpu.github.io/japan_travel/" }, _meta: META_TOOL },
-  { id: "japan-travel-meta", name: "japan_travel_meta", repo: "japan_travel_meta", owner: "rita112025-cpu", category: "生活 / 其他", description: "沖繩自駕行程 PWA・可愛版。", detail: "同一份沖繩行程的可愛版視覺，離線可用、可加入手機主畫面。", tags: ["PWA", "沖繩", "改版"], status: "可用", links: { github: "https://github.com/rita112025-cpu/japan_travel_meta", demo: "https://rita112025-cpu.github.io/japan_travel_meta/" }, _meta: META_TOOL },
   { id: "yijing", name: "yijing", repo: "yijing", owner: "rita112025-cpu", category: "生活 / 其他", description: "易經象徵性解讀工具。", detail: "僅供個人自我反思參考，不構成醫療、法律、財務或心理診斷建議。", tags: ["易經", "自我反思", "工具"], status: "可用", links: { github: "https://github.com/rita112025-cpu/yijing", demo: "https://rita112025-cpu.github.io/yijing/" }, _meta: META_TOOL },
 ]);
 
